@@ -18,7 +18,7 @@ One state file per run, written at the **repo root** of the repo being operated 
 - [ ] <pending step>
 - [x] <done step>
 
-## Dead Ends         # never retry anything listed here
+## Dead Ends         # don't repeat these unless the reason they failed has changed
 - <rejected approach> — <why it failed>
 
 ## Iterations        # append-only, never reset

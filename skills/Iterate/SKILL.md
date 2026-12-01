@@ -5,7 +5,7 @@ category: workflow
 effort: medium
 domain: meta
 tuned-for: claude-5.5
-tuned-on: 2026-10-14
+tuned-on: 2026-12-01
 argument-hint: "[--target PATH --goal TEXT --max N] | [--lenses N]"
 ---
 

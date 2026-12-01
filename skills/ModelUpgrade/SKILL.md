@@ -5,7 +5,7 @@ category: meta
 effort: high
 domain: meta
 tuned-for: claude-5.5
-tuned-on: 2026-10-16
+tuned-on: 2026-12-01
 ---
 
 # ModelUpgrade

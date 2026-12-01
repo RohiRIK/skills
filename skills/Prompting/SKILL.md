@@ -5,7 +5,7 @@ category: prompting
 effort: low
 domain: prompting
 tuned-for: claude-5.5
-tuned-on: 2026-10-14
+tuned-on: 2026-12-01
 user-invocable: false
 ---
 
