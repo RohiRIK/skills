@@ -46,7 +46,7 @@ Reserve `CRITICAL` / `MUST` / `NEVER` for genuine safety or irreversibility gate
 
 ## Thinking and Effort
 
-Current Claude models think natively; on Opus 5.5 and Fable 5.1 thinking is always on. **Effort** (`low` → `max`) sets how deeply they think, so depth is a configuration choice (a skill's `effort` field, the host's settings), not prose.
+Current Claude models think natively; on Opus 5.5 and Fable 5.1 / 5.2 thinking is always on. **Effort** (`low` → `max`) sets how deeply they think, so depth is a configuration choice (a skill's `effort` field, the host's settings), not prose. Defaults differ by model: `medium` on Opus 5.5, `high` on Fable 5.2, so the same skill does more work on Fable unless effort is set.
 
 - Ask for the answer and let thinking handle the reasoning. Delete "think step by step", "think harder", "don't overthink": redundant at best, and a "don't think" rule can't be followed where thinking is always on.
 - Don't ask the model to write out its reasoning in the output or in a `reasoning` field; on Claude 5-family models that can be declined as reasoning extraction. Ask for a short explanation of the answer instead.
@@ -98,11 +98,15 @@ Claude reads charts, diagrams, and screenshots precisely without pre-passes (Opu
 - **Verification is generation-dependent.** Opus 5 over-verified when told to double-check; Fable 5.1 benefits from "test before reporting". Keep real gates (a `Verify` step, a test run), drop per-prompt "re-check your answer" lines unless an A/B shows they help.
 - **Scope.** Current models can widen a task; "deliver what was asked, at the scope intended; suggest extras at the end" holds them to it.
 - **Frontend direction.** Name the specific defaults to avoid (cream backgrounds, italic accent words, "01/02/03" labels, monospace labels, pill buttons); "avoid a generic AI look" just swaps one default for another.
+- **Approvals and bans (Fable 5.2).** Name exactly what needs approval ("ask before deleting files") instead of blanket bans ("never delete files"); broad rules and stale "never retry" notes make it hold back routine work.
+- **Finishing long tasks (Fable 5.2).** It can end a long agentic turn early at `low`/`medium` effort; loop skills keep an explicit exit condition and "don't stop before it".
+- **Code ownership.** Saying the code is the model's own makes it consolidate and change unrequested code; leave it out when the change should stay minimal.
 - **Example sensitivity.** Claude matches the length, tone, and structure of examples closely. Make every example match the desired output; vary them when you want range.
 
 ## References
 
 - Anthropic: "Claude 4 Best Practices" — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-4-best-practices
 - Anthropic: model-migration and prompt-audit guides (bundled with the `claude-api` skill; per-model behavioural shifts for the 4.6 → 5.5 generations)
+- Anthropic: "Prompting Claude Fable 5.2" — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2
 - Anthropic: "Use XML tags to structure your prompts" — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags
 - Anthropic: "Extended thinking tips" — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/extended-thinking-tips

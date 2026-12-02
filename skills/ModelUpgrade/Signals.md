@@ -21,5 +21,7 @@ A hit is a lead, not a verdict. The judge reads the line in context and applies 
 | `anti-format` | fossil | `[Nn]ever use (bullets\|headers\|bold)\|[Nn]o (bullet points\|headers)\b` | Current models already under-format; replace with a rule for when formatting helps. |
 | `tool-discourage` | fossil | `[Oo]nly use tools when\|[Mm]inimi[sz]e tool calls` | Followed literally; the model then answers from stale knowledge. Say when to check a source instead. |
 | `model-pin` | fossil | `\b(claude-(2\|3\|instant)\|[Cc]laude (2\|3(\.[0-9])?\|[Ii]nstant)\|[Oo]pus 4(\.[0-8])?\|[Ss]onnet [34](\.[0-9])?\|[Hh]aiku [34](\.[0-9])?\|GPT-[34]o?\|[Gg]emini [12](\.[0-9])?)\b` | A named older model. Either the text is history (move it to `Generations.md`) or it is a workaround for that model (re-test, then remove). |
+| `blanket-ban` | pressure | `[Nn]ever (retry\|delete\|modify\|touch)\b` | Fable 5.2 turns blanket bans and stale "never retry" notes into extra approval requests. Scope it to what needs a yes and why ("ask before deleting files"); keep it on a real irreversibility gate. |
+| `answer-done` | fossil | `[Tt]reat (that\|the\|your) answer as (done\|final)\|[Dd]on'?t revisit` | Opus 5.5-era line that stops re-examination; Fable 5.2's guide says to remove it. |
 | `grader-vocab` | over-spec | `\b([Yy]ou will be graded\|hidden tests?)\b` | Describes the grader instead of the requirement. |
 | `identity-stub` | over-spec | `^You are (a\|an) (helpful\|expert)` | Fine as a one-line focus; a finding only when it is the only context given. |

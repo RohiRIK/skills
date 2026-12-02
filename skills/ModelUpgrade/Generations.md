@@ -8,9 +8,19 @@ To add another vendor, put its newest generation above that vendor's older ones 
 
 ---
 
-## claude-5.5 — 2026-10 · Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.1
+## claude-5.5 — 2026-10 · Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.1, Fable 5.2, Mythos 5.2
 
 Sources: Anthropic model-migration and prompt-audit guides as bundled with the `claude-api` skill (models table cached 2026-10-06). Claude Opus 5.5 is the default model; Fable 5.1 is the most capable.
+
+**Point release, 2026-11-09: Fable 5.2 and Mythos 5.2.** Sources: Anthropic, "Introducing Claude Fable 5.2 and Claude Mythos 5.2" (2026-11-09); platform release notes (2026-11-09); "Prompting Claude Fable 5.2" and the Fable 5.2 migration guide on platform.claude.com, read 2026-12-01. Opus 5.5 stays the recommended starting model; Fable 5.2 is the top general-availability model and Mythos 5.2 is access-restricted. It shares this generation's behaviour below, with these deltas for skill text:
+- **Effort defaults to `high` on Fable 5.2** (Opus 5.5: `medium`). A skill's `effort` field means one level more work there; set it deliberately rather than relying on the default.
+- **Early stopping on long agentic tasks**, more often at `low` and `medium` effort. Loop and multi-pass skills keep their "don't stop until the exit condition" lines.
+- **Approvals must be specific.** A vague "continue" doesn't carry approval, and over-broad approval rules make it hold back routine work. Name what needs a yes ("ask before deleting files"), not blanket bans ("never delete files").
+- **Caution builds up from stale notes.** "Never retry" style notes in memory or state files cause extra approval requests; scope each note to what failed and why.
+- **Telling it the code is its own** makes it consolidate and change unrequested code. Leave that out where the user wants minimal change.
+- **Lines to drop:** "answer directly without deliberating" (no effect at `medium`+), Opus 5.5-era "treat that answer as done" lines (reduce re-examination), token-budget text (changes spend), and standing "always delegate" instructions.
+- **Clearer final reports than Fable 5.1**; a short "write for a reader with no context" instruction is enough where reports matter.
+- API facts skill text may repeat: prefill, `budget_tokens`, disabling thinking, and forced `tool_choice` return 400; omit sampling parameters.
 
 What changed for skill text:
 - **Thinking is always on** (Opus 5.5, Fable 5.1) and **effort** is the depth control (Opus 5.5 defaults to `medium`). Prose that steers thinking ("think step by step", "think harder", "don't overthink", "answer without deliberating") is dead weight or unfollowable. Depth belongs to the `effort` frontmatter and the host's settings.
