@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "repo": "RohiRIK/skills",
   "description": "Personal library of reusable Agent Skills for Claude Code, opencode, and other AI coding tools. Each entry is a self-contained skill folder with a SKILL.md.",
-  "generated": "2026-12-01T06:51:06Z",
+  "generated": "2027-01-01T06:50:36Z",
   "skills": [
     {
       "name": "AdaptiveExplainers",
@@ -11,7 +11,7 @@
       "effort": "medium",
       "domain": "docs",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "Deliver,Explore,Verify",
       "description": "Choose and verify text, diagrams, interactive HTML, or video when explaining a topic, system, investigation, or decision."
     },
@@ -22,7 +22,7 @@
       "effort": "medium",
       "domain": "agents",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "Delegate,GenerateImage,ReviewPR",
       "description": "Delegate a coding, refactor, PR-review, or image task to the Antigravity CLI (agy) as an autonomous worker. USE WHEN delegating such a task to agy/Antigravity, or running the agy CLI."
     },
@@ -44,7 +44,7 @@
       "effort": "low",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "ApplyPatterns",
       "description": "Reference for API design, database schema, and server architecture. USE WHEN designing an API, modeling a schema, or structuring a backend service."
     },
@@ -55,7 +55,7 @@
       "effort": "medium",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "IncrementalBuild",
       "description": "Implements plan tasks one at a time with compile and commit gates. USE WHEN building from a plan."
     },
@@ -66,7 +66,7 @@
       "effort": "medium",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "Onboard",
       "description": "Analyze an unfamiliar codebase and produce an onboarding guide — architecture map, entry points, conventions, starter CLAUDE.md. USE WHEN joining a new project or onboarding a repo."
     },
@@ -77,7 +77,7 @@
       "effort": "low",
       "domain": "dev",
       "tier": "A-reference",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "",
       "description": "Language coding standards (TS, Python, Bash, PowerShell, Swift, Rust). USE WHEN writing, reviewing, or scaffolding code."
     },
@@ -88,7 +88,7 @@
       "effort": "medium",
       "domain": "ops",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "Audit",
       "description": "Audit Claude Code context-window consumption across agents, skills, MCP servers, and rules, and produce prioritized token-savings recommendations. USE WHEN context feels bloated or you want to cut token usage."
     },
@@ -99,7 +99,7 @@
       "effort": "medium",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "AddCommand,CreateCli,UpgradeTier",
       "description": "Generate a production-ready TypeScript CLI; shared base that routes to CreateCLI-Agent or CreateCLI-Human. USE WHEN create a CLI, command-line tool, or wrap an API. NOT FOR agent skills (use CreateSkill) or Python."
     },
@@ -110,7 +110,7 @@
       "effort": "medium",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "",
       "description": "Generate a production-ready TypeScript CLI for autonomous agents (JSON contract, non-interactive, semantic exits). USE WHEN create an agent CLI, tool for LLM/automation, or wrap an API for agents. NOT FOR human-first interactive CLIs (use CreateCLI-Human), agent skills (use CreateSkill), or Python."
     },
@@ -121,7 +121,7 @@
       "effort": "medium",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "",
       "description": "Generate a production-ready TypeScript CLI for human operators (TTY UX, prose help, optional JSON). USE WHEN create a CLI for people, interactive command-line tool, or wrap an API for humans. NOT FOR agent-first CLIs (use CreateCLI-Agent), agent skills (use CreateSkill), or Python."
     },
@@ -132,7 +132,7 @@
       "effort": "medium",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "ClaudeCode,Hermes,OpenClaw,OpenCode",
       "description": "Generate lifecycle hooks for AI agent runtimes (Claude Code, OpenCode, OpenClaw, Hermes Agent). USE WHEN writing, wiring, or debugging an event hook, plugin hook, or agent automation trigger."
     },
@@ -143,7 +143,7 @@
       "effort": "medium",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "BuildServer,ConnectServer,TestServer",
       "description": "Build a Model Context Protocol (MCP) server with the official SDK — tools, resources, prompts, transport, and security. USE WHEN creating, scaffolding, connecting, or debugging an MCP server."
     },
@@ -154,7 +154,7 @@
       "effort": "high",
       "domain": "agents",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "CreatePlugin",
       "description": "Package a project as an AI-agent plugin with Hermes, Claude, OpenClaw, Pi, OpenCode, and MCP adapters. USE WHEN porting workflows across agent hosts. NOT FOR standalone CLIs (use CreateCLI)."
     },
@@ -165,7 +165,7 @@
       "effort": "medium",
       "domain": "meta",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "CanonicalizeSkill,CreateSkill,ImproveSkill,OptimizeDescription,TestSkill,UpdateSkill,ValidateSkill",
       "description": "Create, validate, and improve individual skills. USE WHEN create/validate/improve a skill or a skill isn't triggering. NOT FOR TypeScript CLI generation (use CreateCLI) or whole-library audits (use SkillForge)."
     },
@@ -176,7 +176,7 @@
       "effort": "medium",
       "domain": "data",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "BuildReport",
       "description": "Turn a raw Excel/CSV dataset into a two-layer report — plain-language summary plus untouched raw data. USE WHEN someone shares a spreadsheet wanting a report, analysis, summary, or breakdown."
     },
@@ -187,7 +187,7 @@
       "effort": "low",
       "domain": "ops",
       "tier": "A-reference",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "",
       "description": "Reference for Docker and Docker Compose local dev patterns. USE WHEN writing a Dockerfile or compose file, or containerizing local dev."
     },
@@ -198,7 +198,7 @@
       "effort": "medium",
       "domain": "docs",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "Compose,Localize,Profile,Reply,Review,Rewrite",
       "description": "Use when drafting, replying to, reviewing, or localizing email. Apply owner language policy, native templates, tone rules, and lint. Drafts only; never sends. NOT FOR social posts (use SocialPost)."
     },
@@ -209,7 +209,7 @@
       "effort": "medium",
       "domain": "design",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "DesignBrief,Redesign,SlopAudit",
       "description": "Visual direction and anti-slop gate — typography, color, motion. USE WHEN building any page/dashboard/UI, redesigning, design direction, or looks templated/AI-made. NOT FOR component logic or performance (use FrontendDesign)."
     },
@@ -220,7 +220,7 @@
       "effort": "low",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "GenerateComponent,OptimizePerformance",
       "description": "Reference for building React/Next.js components, hooks, state, and performance. USE WHEN building components, hooks, state, or optimizing renders. NOT FOR visual styling, typography, or color (use FrontendAesthetics)."
     },
@@ -231,7 +231,7 @@
       "effort": "medium",
       "domain": "ops",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "Changelog,CommitPush,PullRequest,Release,RepoHygiene",
       "description": "Manage a GitHub repo via the gh CLI — hygiene, changelog, commit/push, PRs, releases, branch cleanup. USE WHEN clean up the repo, update the changelog, commit/push, open a PR, or cut a release. NOT FOR git branching/merge theory (use GitWorkflow)."
     },
@@ -242,7 +242,7 @@
       "effort": "low",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "",
       "description": "Reference for git branching strategies, commit conventions, merge vs rebase, and conflict resolution. USE WHEN choosing a branching model, resolving conflicts, or setting commit conventions. NOT FOR running gh repo operations like push/PR/release (use GitHubOps)."
     },
@@ -253,7 +253,7 @@
       "effort": "medium",
       "domain": "ops",
       "tier": "B-command",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "AutoFix,RunHygiene",
       "description": "Audit ~/.claude for git, skill, code, and rules hygiene issues. USE WHEN auditing the Claude config, checking harness health, or cleaning up skills/hooks/rules."
     },
@@ -264,7 +264,7 @@
       "effort": "medium",
       "domain": "meta",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "ResumeLoop,RunLenses,RunLoop",
       "description": "Bounded multi-pass loop: improve mode (one change per pass, Verify + Reflect, inline or wake-driven) or analysis mode (--lenses, read-only). USE WHEN iterate, refine, keep improving, or explore deeper."
     },
@@ -275,7 +275,7 @@
       "effort": "high",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "NewPlugin",
       "description": "Phased playbook to build or port a native SwiftUI macOS menu bar app. USE WHEN starting or porting a macOS menu bar plugin. NOT FOR one view's styling (use MacUX)."
     },
@@ -286,7 +286,7 @@
       "effort": "high",
       "domain": "meta",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "Adapt,Apply,Assess,Watch",
       "description": "Re-tune skills for any model, current or named: judge relevance and fit, then reprompt, replan, or retire. USE WHEN switching models, a model ships, or skills feel dated."
     },
@@ -297,7 +297,7 @@
       "effort": "medium",
       "domain": "agents",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "Delegate,ReviewPR",
       "description": "Delegate a coding, refactor, or PR-review task to the OpenCode CLI as an autonomous worker. USE WHEN delegating such a task to OpenCode, or running the opencode CLI."
     },
@@ -308,7 +308,7 @@
       "effort": "high",
       "domain": "agents",
       "tier": "D-fork",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "Decompose,MergeQueue,RunLayer",
       "description": "Decompose a spec into a dependency DAG, build units in parallel via delegation, review each in a separate context. USE WHEN orchestrating multi-unit or parallel work, or landing a spec."
     },
@@ -319,7 +319,7 @@
       "effort": "medium",
       "domain": "agents",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "Delegate,ReviewPR",
       "description": "Delegate a coding, refactor, or PR-review task to the Pi (pi.dev) CLI as an autonomous worker. USE WHEN delegating such a task to Pi, or running the pi CLI."
     },
@@ -330,7 +330,7 @@
       "effort": "low",
       "domain": "prompting",
       "tier": "A-reference",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "",
       "description": "Vendor-agnostic prompt-engineering standard library. USE WHEN authoring or refining a prompt, system message, skill, agent instruction, or rule file."
     },
@@ -341,7 +341,7 @@
       "effort": "low",
       "domain": "meta",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "RunReflect",
       "description": "Self-rate the just-finished output on five axes with evidence, then fix any gap scored ≤3. USE WHEN a non-trivial task finishes — 3+ files, a multi-step workflow, or 3+ debug attempts."
     },
@@ -352,7 +352,7 @@
       "effort": "medium",
       "domain": "docs",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "RunResearch",
       "description": "Research a question at three depths (quick / standard / deep multi-agent fan-out), then synthesize cited findings. USE WHEN researching a topic, gathering sources, comparing options, or getting a cross-provider second opinion."
     },
@@ -385,7 +385,7 @@
       "effort": "medium",
       "domain": "meta",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "AddTelemetry,AuditAgentic",
       "description": "Audit the whole skill library for agentic readiness and instrument it with telemetry in bulk. USE WHEN auditing skills for autonomy, finding agentic gaps, or adding execution logging across skills. NOT FOR creating a single skill (use CreateSkill) or re-tuning for a new model (use ModelUpgrade)."
     },
@@ -396,7 +396,7 @@
       "effort": "medium",
       "domain": "docs",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "Compose,Localize,Profile,Refresh,Reply,Repurpose,Review,Rewrite,Thread",
       "description": "Write, rewrite, repurpose, localize, and review social posts in English and Hebrew. USE WHEN drafting or checking a post, tweet, thread, caption, or comment (פוסט). NOT FOR email (use Email)."
     },
@@ -407,7 +407,7 @@
       "effort": "medium",
       "domain": "dev",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "ExploreAndSpec",
       "description": "Explores code and project memory, then writes acceptance criteria. USE WHEN defining what to build before planning."
     },
@@ -429,7 +429,7 @@
       "effort": "medium",
       "domain": "testing",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "FeatureTdd,ProveIt",
       "description": "Runs test-first development for features and bug fixes. USE WHEN writing tests first, testing a new feature, or fixing a bug with a failing test."
     },
@@ -440,7 +440,7 @@
       "effort": "medium",
       "domain": "testing",
       "tier": "B-command",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "RunVerify",
       "description": "Run a build/type/lint/test/secret/diff gate ending in a READY / NOT READY verdict. USE WHEN verifying changes, before commit or PR, or as a quality gate."
     },
@@ -451,7 +451,7 @@
       "effort": "low",
       "domain": "meta",
       "tier": "C-auto",
-      "tuned_for": "claude-5.5",
+      "tuned_for": "claude-5.6",
       "workflows": "",
       "description": "Index of composed skill chains: which skills to run in what order for a full job. USE WHEN combining skills or asked 'what's the workflow for X'."
     }

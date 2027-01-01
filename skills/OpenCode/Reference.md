@@ -39,7 +39,7 @@ Pin an explicit path when needed:
 | `--dir <path>` | Run in this directory (prefer over `cd`) |
 | `--format json` | Raw JSON event stream — use only when parsing programmatically |
 | `-f, --file <path>` | Attach file(s) as context (repeatable / array) |
-| `-m, --model provider/model` | Force a model, e.g. `anthropic/claude-sonnet-4-6` |
+| `-m, --model provider/model` | Force a model, e.g. `anthropic/claude-sonnet-5-6` |
 | `--agent <name>` | OpenCode agent: `build` (writes code) or `plan` (read-only planning) |
 | `--variant <level>` | Reasoning effort: `high`, `max`, `minimal` |
 | `--thinking` | Surface model thinking blocks |

@@ -4,8 +4,8 @@ description: "Index of composed skill chains: which skills to run in what order 
 category: workflow
 effort: low
 domain: meta
-tuned-for: claude-5.5
-tuned-on: 2026-10-14
+tuned-for: claude-5.6
+tuned-on: 2027-01-01
 ---
 
 # Workflows

@@ -4,8 +4,8 @@ description: "Self-rate the just-finished output on five axes with evidence, the
 category: quality
 effort: low
 domain: meta
-tuned-for: claude-5.5
-tuned-on: 2026-10-17
+tuned-for: claude-5.6
+tuned-on: 2027-01-01
 ---
 
 # Reflect

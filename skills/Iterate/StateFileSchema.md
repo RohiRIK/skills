@@ -1,6 +1,6 @@
 # `.agent-state.md` — State File Schema
 
-One state file per run, written at the **repo root** of the repo being operated on, gitignored (working state, not a tracked artifact). `Iterate` (`RunLoop` / `ResumeLoop`) and `Orchestrate` (`Decompose` / `RunLayer` / `MergeQueue`) both read and write it. It is what carries context across passes: each pass reads the prior state, acts, and writes back — so failure context carries forward and rejected approaches are never retried.
+One state file per run, written at the **repo root** of the repo being operated on, gitignored (working state, not a tracked artifact). `Iterate` (`RunLoop` / `ResumeLoop`) and `Orchestrate` (`Decompose` / `RunLayer` / `MergeQueue`) both read and write it. It is what carries context across passes: each pass reads the prior state, acts, and writes back — so failure context carries forward and a rejected approach is only tried again when the reason it failed has changed.
 
 ## Required sections
 

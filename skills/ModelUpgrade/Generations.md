@@ -8,6 +8,22 @@ To add another vendor, put its newest generation above that vendor's older ones 
 
 ---
 
+## claude-5.6 — 2026-12 · Opus 5.6, Sonnet 5.6
+
+Sources: Anthropic, "Introducing Claude Opus 5.6 and Claude Sonnet 5.6" (2026-12-21); the Opus 5.6 and Sonnet 5.6 model overviews, prompting guides ("Prompting Claude Opus 5.6", "Prompting Claude Sonnet 5.6") and migration guides on platform.claude.com; platform release notes (2026-12-21). Read 2027-01-01 by the monthly watch. Opus 5.6 is "the model to start with for most workloads"; Fable 5.2 (in `claude-5.5`) stays the top general-availability model. Both guides say to keep prompts that worked on 5.5 and change them only where a described behaviour shows up.
+
+What changed for skill text:
+- **Effort defaults to `medium` on both** (Sonnet 5.5 defaulted to `high`), and a level produces a different amount of thinking than on 5.5. Lower levels check their work less. A skill that needs careful checking sets `effort` deliberately.
+- **Opus 5.6 is more conscientious and can be over-cautious.** It reads sources more deeply, checks its work more, and may treat another agent's warning, a note, or its own earlier plan as a rule. Phrase state files, handoff notes and warnings as things to check, not commands ("a previous pass found X; confirm before relying on it"). Name the exact actions that need approval.
+- **Narration moved again.** Opus 5.6 writes its own updates on long agentic tasks, so forced status schedules should go; but both models can start calling tools before saying their plan. If a skill needs the plan up front, ask for one or two sentences before the first tool call.
+- **Opus 5.6 is more concise** than 5.5. Don't add word, page or item targets by default (they lengthen output 25–35%); where a hard limit exists, aim for about 70% of it, and let safety information run over.
+- **Sonnet 5.6 follows formatting instructions very closely**, so formatting rules written for older models over-apply; a "no markup" rule can also suppress citations. It can drop a format or persona rule when the user asks, unless told the rules hold for the whole conversation.
+- **Sonnet 5.6 asks questions more often** and can make unrequested changes when told to finish without asking. Pair "finish the whole task before you reply" with "make the smallest change that fully does what was asked".
+- **Sonnet 5.6 final reports can leave out details**; ask for a complete report that states as fact only what tool results show.
+- **Time estimates assume the model does the work.** Say when people will do it.
+- **Still true:** don't ask for written-out reasoning in the response (`reasoning_extraction` refusals); remove outdated style rules (e.g. "drop grammar for brevity").
+- API facts skill text may repeat: thinking is adaptive and can't be disabled; prefill, sampling parameters, `budget_tokens` and forced `tool_choice` return 400; editing earlier turns or the system prompt mid-conversation fails the prefix check.
+
 ## claude-5.5 — 2026-10 · Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.1, Fable 5.2, Mythos 5.2
 
 Sources: Anthropic model-migration and prompt-audit guides as bundled with the `claude-api` skill (models table cached 2026-10-06). Claude Opus 5.5 is the default model; Fable 5.1 is the most capable.

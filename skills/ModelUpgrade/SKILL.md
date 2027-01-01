@@ -4,8 +4,8 @@ description: "Re-tune skills for any model, current or named: judge relevance an
 category: meta
 effort: high
 domain: meta
-tuned-for: claude-5.5
-tuned-on: 2026-12-01
+tuned-for: claude-5.6
+tuned-on: 2027-01-01
 ---
 
 # ModelUpgrade
