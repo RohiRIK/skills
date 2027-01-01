@@ -4,8 +4,8 @@ description: "Delegate a coding, refactor, or PR-review task to the OpenCode CLI
 category: delegation
 effort: medium
 domain: agents
-tuned-for: claude-5.5
-tuned-on: 2026-10-14
+tuned-for: claude-5.6
+tuned-on: 2027-01-01
 argument-hint: [task description]
 ---
 

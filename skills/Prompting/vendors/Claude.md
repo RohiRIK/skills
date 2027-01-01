@@ -6,7 +6,7 @@ description: Claude-specific prompting addendum. Layer on top of Core.md when th
 
 # Vendor Addendum — Claude
 
-Opt-in. Apply on top of `Core.md` when the target model is Claude. Written for the current generation (the head of `ModelUpgrade/Generations.md`, Claude 5.5 family as of 2026-10). Where behaviour differs by model, it is written as a conditional; the per-generation history of what changed lives in that ledger, not here.
+Opt-in. Apply on top of `Core.md` when the target model is Claude. Written for the current generation (the head of `ModelUpgrade/Generations.md`, Claude 5.6 family as of 2027-01). Where behaviour differs by model, it is written as a conditional; the per-generation history of what changed lives in that ledger, not here.
 
 ## XML Steering (Claude parses XML tags well)
 
@@ -46,11 +46,10 @@ Reserve `CRITICAL` / `MUST` / `NEVER` for genuine safety or irreversibility gate
 
 ## Thinking and Effort
 
-Current Claude models think natively; on Opus 5.5 and Fable 5.1 / 5.2 thinking is always on. **Effort** (`low` → `max`) sets how deeply they think, so depth is a configuration choice (a skill's `effort` field, the host's settings), not prose. Defaults differ by model: `medium` on Opus 5.5, `high` on Fable 5.2, so the same skill does more work on Fable unless effort is set.
+Current Claude models think natively; on Opus 5.6, Sonnet 5.6, and Fable 5.2 thinking is always on. **Effort** (`low` → `max`) sets how deeply they think, so depth is a configuration choice (a skill's `effort` field, the host's settings), not prose. Defaults differ by model: `medium` on Opus 5.6 and Sonnet 5.6, `high` on Fable 5.2, so the same skill does more work on Fable unless effort is set. Lower effort also means less self-checking.
 
 - Ask for the answer and let thinking handle the reasoning. Delete "think step by step", "think harder", "don't overthink": redundant at best, and a "don't think" rule can't be followed where thinking is always on.
 - Don't ask the model to write out its reasoning in the output or in a `reasoning` field; on Claude 5-family models that can be declined as reasoning extraction. Ask for a short explanation of the answer instead.
-- Only where thinking is genuinely off (a Sonnet 5.5 route on `between_tools`), the word "think" still nudges extra reasoning; "consider" and "evaluate" are neutral there.
 
 ## Goals Over Choreography
 
@@ -101,12 +100,20 @@ Claude reads charts, diagrams, and screenshots precisely without pre-passes (Opu
 - **Approvals and bans (Fable 5.2).** Name exactly what needs approval ("ask before deleting files") instead of blanket bans ("never delete files"); broad rules and stale "never retry" notes make it hold back routine work.
 - **Finishing long tasks (Fable 5.2).** It can end a long agentic turn early at `low`/`medium` effort; loop skills keep an explicit exit condition and "don't stop before it".
 - **Code ownership.** Saying the code is the model's own makes it consolidate and change unrequested code; leave it out when the change should stay minimal.
+- **Notes are leads, not rules (Opus 5.6).** It can treat another agent's warning, a note, or its own earlier plan as a rule and over-ask. Write state files and handoffs as things to check ("a previous pass found X; confirm before relying on it").
+- **Plan before the first tool call.** Opus 5.6 and Sonnet 5.6 can start calling tools before saying what they'll do; where the user needs the plan, ask for one or two sentences first. Drop forced status schedules: Opus 5.6 writes its own updates.
+- **Length targets backfire (Opus 5.6).** It is concise by default; word, page or item targets lengthen output. Where a hard limit exists, aim for about 70% of it.
+- **Formatting rules bite harder (Sonnet 5.6).** It follows them very closely, so old anti-markup rules over-apply and can suppress citations. Say the system rules hold for the whole conversation when a user request shouldn't override them.
+- **Finish vs. ask (Sonnet 5.6).** It asks more questions; "finish the whole task before you reply" fixes that, paired with "make the smallest change that fully does what was asked".
+- **Time estimates** assume the model does the work; say when people will.
 - **Example sensitivity.** Claude matches the length, tone, and structure of examples closely. Make every example match the desired output; vary them when you want range.
 
 ## References
 
 - Anthropic: "Claude 4 Best Practices" — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-4-best-practices
 - Anthropic: model-migration and prompt-audit guides (bundled with the `claude-api` skill; per-model behavioural shifts for the 4.6 → 5.5 generations)
+- Anthropic: "Prompting Claude Opus 5.6" — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6
+- Anthropic: "Prompting Claude Sonnet 5.6" — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6
 - Anthropic: "Prompting Claude Fable 5.2" — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2
 - Anthropic: "Use XML tags to structure your prompts" — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/use-xml-tags
 - Anthropic: "Extended thinking tips" — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/extended-thinking-tips

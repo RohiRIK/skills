@@ -4,8 +4,8 @@ description: "Explores code and project memory, then writes acceptance criteria.
 category: workflow
 effort: medium
 domain: dev
-tuned-for: claude-5.5
-tuned-on: 2026-10-14
+tuned-for: claude-5.6
+tuned-on: 2027-01-01
 ---
 
 # Spec

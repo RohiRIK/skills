@@ -4,8 +4,8 @@ description: "Decompose a spec into a dependency DAG, build units in parallel vi
 category: workflow
 effort: high
 domain: agents
-tuned-for: claude-5.5
-tuned-on: 2026-10-14
+tuned-for: claude-5.6
+tuned-on: 2027-01-01
 context: fork
 agent: general-purpose
 ---

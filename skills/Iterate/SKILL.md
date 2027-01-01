@@ -4,8 +4,8 @@ description: "Bounded multi-pass loop: improve mode (one change per pass, Verify
 category: workflow
 effort: medium
 domain: meta
-tuned-for: claude-5.5
-tuned-on: 2026-12-01
+tuned-for: claude-5.6
+tuned-on: 2027-01-01
 argument-hint: "[--target PATH --goal TEXT --max N] | [--lenses N]"
 ---
 

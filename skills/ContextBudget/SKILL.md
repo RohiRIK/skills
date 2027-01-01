@@ -4,8 +4,8 @@ description: "Audit Claude Code context-window consumption across agents, skills
 category: meta
 effort: medium
 domain: ops
-tuned-for: claude-5.5
-tuned-on: 2026-10-16
+tuned-for: claude-5.6
+tuned-on: 2027-01-01
 ---
 
 # ContextBudget

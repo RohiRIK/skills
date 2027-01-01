@@ -25,7 +25,7 @@ Pi acts on the prompt verbatim. Make it self-contained:
 ```bash
 cd /path/to/project && timeout 300 pi -p 'Add retry-with-backoff to all outbound \
 HTTP calls in src/api/. Use the existing logger. Add unit tests and run `bun test` \
-until green.' -a --model anthropic/claude-sonnet-4-6
+until green.' -a --model anthropic/claude-sonnet-5-6
 ```
 
 Always wrap in `timeout` (see `Reference.md` → Timeouts). Omit `--model` to use the
